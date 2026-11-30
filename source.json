@@ -4,8 +4,13 @@
   "version": "v3.0.0",
   "commit_sha": "5d88e6a62adeb1c9efb055b62c5fda3509299898",
   "url": "https://github.com/martincostello/rebaser",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/martincostello/rebaser/v3.0.0/sha256-d254725bb7d25a8fca5d9d7f0932a92f62d10f120dcc3683299641a16eb05f25.tar.gz",
+    "sha256": "d254725bb7d25a8fca5d9d7f0932a92f62d10f120dcc3683299641a16eb05f25",
+    "size_bytes": 625331
+  }
 }
